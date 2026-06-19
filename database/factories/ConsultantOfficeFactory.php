@@ -37,8 +37,8 @@ class ConsultantOfficeFactory extends Factory
             'province_id' => mt_rand(1,10),
             'city_id' => mt_rand(1,10),
             'full_address' => $this->faker->address(),
-            'lat' => $this->faker->randomFloat(7, 60, 61),
-            'long' => $this->faker->randomFloat(7, 109, 110),
+            'lat' => $this->faker->randomFloat(5, -8.9, -5.8),
+            'long' => $this->faker->randomFloat(5, 105.0, 114.7)
         ];
     }
 }
